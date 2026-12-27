@@ -30,12 +30,3 @@ Sobald Sie die Schritte beachtet haben können Sie die Schedule_UpdateAppTask_up
 
 Dieser wird nach der Aufgabenplanung beim nächsten Login bzw. Hochfahren 60sec lang warten bis sich die Pakete updaten.
 Sie können auch die Wartezeit verringern, wenn Sie den ``` "Start-Sleep -Seconds 60" ``` verinngern d.h. die Zahl ist umändern, je nach Ihren Bedürfnis.
-
-# WinDebloat !! Under Development!
-
-Vorerst ist noch kein Script vorhanden.
-Werde es noch bei Bedarf hinzufügen.
-
-# Liste für Apps !! Under Development!
-
-Wird später nachgereichet.
