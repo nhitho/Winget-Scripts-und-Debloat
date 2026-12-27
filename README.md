@@ -1,5 +1,3 @@
-# Under development!!!!!
-
 # Winget Scripts 
 
 Für automatische Updates und für Installieren der Apps.
